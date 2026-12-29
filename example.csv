@@ -1,0 +1,6 @@
+path,previous,current,plan,offline
+/index.html,a1,a2,keep,yes
+/main.js,b1,b2,refresh,yes
+/icons.svg,-,c1,skip,yes
+/old.js,d1,-,keep,no
+/photo.jpg,p1,p1,keep,no
